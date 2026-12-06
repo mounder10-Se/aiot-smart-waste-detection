@@ -1,0 +1,45 @@
+# ===== Secrets (NE JAMAIS publier) =====
+.env
+.env.*
+!.env.example
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
+build/
+dist/
+
+# ===== Environnements virtuels =====
+venv/
+.venv/
+env/
+ENV/
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== IDE =====
+.vscode/
+
+# ===== Données lourdes (datasets et vidéos) =====
+dataset/
+datasets/
+dataset.zip
+original_videos/
+original_videos.zip
+*.mp4
+*.avi
+*.mov
+
+# ===== Sorties d'entraînement YOLO =====
+runs/
+
+# ===== Archives =====
+*.rar
+*.zip
+
+# ===== Système =====
+.DS_Store
+Thumbs.db
